@@ -1,0 +1,32 @@
+<IDOCTYPE html>
+<html>
+<head>
+     <title>Profil Saya - tiara</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="foto-profil.jpg" alt="foto profil saya
+      <img src="foto-frofil.jpg" alt="foto frofil saya"<H>
+   <hI> TIARA KUSUMA NINGSIH</hI>
+   <p>Siswa SMA yang tertarik dengan teknologi dan desain. Selamat datang di website pertama saya </p>
+   Selamat datang di website pertama saya </p>
+   <a href="https://www.instagram.com.tiaraaawwiu">Kunjungi instagram saya</a>
+   <button id="sapa button">sapa saya </button>
+   </div>
+   <script src="scrip.js"></script>
+   </body>
+   </html>
+  
+     
+   
+
+
+
+
+
+
+
+
+
+
+      '
