@@ -1,0 +1,16 @@
+body {
+     background-color: FFFFEO;/ Warna merah muda /
+     font-family: Arial, sans-serif;/ Slab/
+     color: 65656:/ warna teks utama  [biru langit]
+}
+.kartu-profil {
+   width:655px
+   margin: 65x auto; / 65x jarak atas/bawah, auto menengahkan kiri/kanan
+   padding: 55px;
+   background-color: pinky;
+   border-radius: 5px; / membuat sudut mnjai lengkung /
+   box-shadow: o 6px 5px gba{o,o,o,o};/efek bayangan /
+   text-align: center:/ menengahkan semua teks di dalam kartu/
+
+
+     
